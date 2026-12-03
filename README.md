@@ -101,14 +101,6 @@ Busco constantemente aprimorar minhas habilidades por meio de projetos autorais,
 
 ---
 
-###  Cursos e Certificações
-
-| Certificação | Instituição | Certificado |
-| :--- | :--- | :---: |
-| Desenvolvimento Web Responsivo (HTML e CSS) | freeCodeCamp | [Visualizar](https://freecodecamp.org/certification/estevansabio/responsive-web-design-v9) |
-
----
-
 ###  Conquistas e Participações
 
 #### 🔬 Mostra de Ciências e Tecnologia — Instituto 3M
