@@ -155,6 +155,7 @@ O projeto tem como objetivo facilitar a organização, a padronização e a insp
 
 **Status:** Em desenvolvimento, logo mais teremos alterações.
 
+*A imagem de cadastro de bancada contém uma representação ilustrativa para fins de demonstração.*
 
 ---
 
