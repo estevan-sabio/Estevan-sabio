@@ -122,9 +122,9 @@ Participação em evento científico e tecnológico, envolvendo o desenvolviment
 
 
 <h3>
-    <img src="./logo-spatios.png" 
+    <img src="./imagens/spatios/logo.png" 
          alt="Logo SPatios" 
-         width="50" 
+         width="40" 
          align="center"/>
     SPatios — Organização Inteligente de Ambientes
 </h3>
